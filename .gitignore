@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.test-dist/
+coverage/
+*.tgz
+
+# Configuración local de npm (nunca subir tokens)
+.npmrc
+
+# Salidas generadas
+*.xlsx
+*.csv
+
+# Editores y sistema
+.idea/
+.vscode/
+.DS_Store

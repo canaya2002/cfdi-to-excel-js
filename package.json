@@ -1,0 +1,64 @@
+{
+  "name": "cfdi-to-excel",
+  "version": "0.1.0",
+  "description": "Convierte CFDI 4.0 y 3.3 (XML del SAT) a Excel (.xlsx) y CSV con auditoría local del lote. / Convert Mexican CFDI 4.0 and 3.3 XML invoices to Excel and CSV.",
+  "license": "MIT",
+  "author": "Carlos Anaya Ruiz <https://www.carlosanayaruiz.com>",
+  "homepage": "https://www.carlosanayaruiz.com/es/herramientas/cfdi-a-excel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/canaya2002/cfdi-to-excel-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/canaya2002/cfdi-to-excel-js/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "cfdi-to-excel": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cfdi",
+    "cfdi-40",
+    "sat",
+    "mexico",
+    "xml",
+    "excel",
+    "xlsx",
+    "csv",
+    "facturacion-electronica",
+    "typescript",
+    "cli"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test \".test-dist/tests/*.test.js\"",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2",
+    "write-excel-file": "^4.1.23"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "fflate": "^0.8.4",
+    "typescript": "^7.1.2"
+  }
+}
