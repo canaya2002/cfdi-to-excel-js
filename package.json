@@ -1,6 +1,6 @@
 {
   "name": "cfdi-to-excel",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Convierte CFDI 4.0 y 3.3 (XML del SAT) a Excel (.xlsx) y CSV con auditoría local del lote. / Convert Mexican CFDI 4.0 and 3.3 XML invoices to Excel and CSV.",
   "license": "MIT",
   "author": "Carlos Anaya Ruiz <https://www.carlosanayaruiz.com>",
@@ -23,7 +23,7 @@
     "./package.json": "./package.json"
   },
   "bin": {
-    "cfdi-to-excel": "./dist/cli.js"
+    "cfdi-to-excel": "dist/cli.js"
   },
   "files": [
     "dist",
